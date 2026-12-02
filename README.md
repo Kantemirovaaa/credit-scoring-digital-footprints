@@ -1,5 +1,14 @@
 # Credit Scoring Using Digital Footprints
 
+## Portfolio overview
+
+Academic team project in credit risk modelling: logistic regression, ROC/AUC evaluation, synthetic reconstruction and an independent dataset comparison. Elizaveta Kantemirova is one of four credited team members; individual responsibilities are not separated in this repository.
+
+**Review first:** [notebook](Digital_Footprints_reproduction.ipynb), [saved results](results.json), and [presentation](presentation/slides.pdf).
+
+**Interpretation:** Home Credit application variables are proxies, not the original paper's website footprints; `EXT_SOURCE_3` is used as a score proxy. The synthetic replica is calibrated from published results and is not independent validation. The Home Credit exercise tests transfer to a different setting.
+
+
 > **Can the traces a customer leaves on a website replace a credit bureau?**
 
 A reproduction and replication of [Berg, Burg, Gombovic and Puri (2020)](https://doi.org/10.1093/rfs/hhz099) for the HSE University Research Seminar in Data Analysis in Finance.
